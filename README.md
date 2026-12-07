@@ -226,13 +226,3 @@ decisions.
 -   Analytical judgement: avoiding causal claims, recognising
     post-contact leakage, and separating scenario assumptions from
     observed results.
-
-## Repository contents
-
-Keep the repository focused on the Excel deliverable:
-
--   `Bank_Marketing_Excel_Analyst_Workbook_v1.xlsx`
--   `README.md`
-
-No separate chart image files are required because the dashboard charts
-are embedded in the workbook.
